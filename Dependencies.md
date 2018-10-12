@@ -9,3 +9,7 @@ Raspbian
 [Skyfield](https://github.com/skyfielders/python-skyfield)
 
 [gphoto](http://gphoto.org/)
+
+[pigpio](http://abyz.me.uk/rpi/pigpio/)
+
+[gpsd](https://learn.adafruit.com/adafruit-ultimate-gps-hat-for-raspberry-pi/use-gpsd)
