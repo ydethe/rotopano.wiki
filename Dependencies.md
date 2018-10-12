@@ -1,15 +1,13 @@
-Raspbian
+OS : Raspbian
 
-[Berryconda](https://github.com/jjhelmus/berryconda)
+Python Distribution : [Berryconda](https://github.com/jjhelmus/berryconda)
 
-[RTIMULib2](https://github.com/richardstechnotes/RTIMULib2)
+IMU fusion algorithm : [RTIMULib2](https://github.com/richardstechnotes/RTIMULib2)
 
-[Astropy](http://www.astropy.org/)
+Ephemeris : [Astropy](http://www.astropy.org/)
 
-[Skyfield](https://github.com/skyfielders/python-skyfield)
+Photo triggering : [gphoto](http://gphoto.org/)
 
-[gphoto](http://gphoto.org/)
+GPIO management : [pigpio](http://abyz.me.uk/rpi/pigpio/)
 
-[pigpio](http://abyz.me.uk/rpi/pigpio/)
-
-[gpsd](https://learn.adafruit.com/adafruit-ultimate-gps-hat-for-raspberry-pi/use-gpsd)
+GPS management : [gpsd](https://learn.adafruit.com/adafruit-ultimate-gps-hat-for-raspberry-pi/use-gpsd)
